@@ -1,0 +1,93 @@
+git init
+git add .
+git commit -m "initial commit"
+git branch -M main
+git remote add origin YOUR_GITHUB_REPO_URL
+git push -u origin main
+
+import React from "react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+
+export default function ERPWebsite() {
+  return (
+    <div className="bg-white text-gray-900">
+      {/* Hero Section */}
+      <section className="text-center py-20 px-6">
+        <h1 className="text-4xl md:text-6xl font-bold mb-6">
+          The Operating System for International Property Agencies
+        </h1>
+        <p className="text-lg md:text-xl mb-8 max-w-3xl mx-auto">
+          From lead to commission payout — automate your entire sales process with built-in commission calculation and e-signing.
+        </p>
+        <Button className="text-lg px-6 py-3 rounded-2xl">Book Demo</Button>
+      </section>
+
+      {/* Problem Section */}
+      <section className="bg-gray-50 py-16 px-6 text-center">
+        <h2 className="text-3xl font-semibold mb-8">Still Managing Deals Manually?</h2>
+        <div className="max-w-3xl mx-auto space-y-4 text-lg">
+          <p>Commission calculations in Excel → errors & disputes</p>
+          <p>Multi-level overrides are messy and unclear</p>
+          <p>Slow signing delays deal closure</p>
+          <p>No centralized system for international teams</p>
+        </div>
+      </section>
+
+      {/* Solution Section */}
+      <section className="py-20 px-6">
+        <h2 className="text-3xl font-semibold text-center mb-12">
+          One Platform to Run Your Entire Agency
+        </h2>
+        <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          <Card className="rounded-2xl shadow">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-bold mb-3">Commission Automation</h3>
+              <p>
+                Automatically calculate multi-level commissions and overrides with full transparency.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl shadow">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-bold mb-3">Built-in E-Signing</h3>
+              <p>
+                Send agreements instantly and get them signed anywhere — no printing, no delays.
+              </p>
+            </CardContent>
+          </Card>
+
+          <Card className="rounded-2xl shadow">
+            <CardContent className="p-6">
+              <h3 className="text-xl font-bold mb-3">Lead & Agent Management</h3>
+              <p>
+                Track leads, assign agents, and monitor performance across teams globally.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Benefits Section */}
+      <section className="bg-gray-50 py-16 px-6 text-center">
+        <h2 className="text-3xl font-semibold mb-10">Built for Scale, Speed, and Accuracy</h2>
+        <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto text-lg">
+          <p>✔ Eliminate commission disputes</p>
+          <p>✔ Save hours of admin work</p>
+          <p>✔ Close deals faster</p>
+          <p>✔ Manage international teams easily</p>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="py-20 px-6 text-center">
+        <h2 className="text-3xl font-semibold mb-6">See ERP 213 in Action</h2>
+        <p className="mb-8 text-lg">
+          Discover how you can automate your operations and scale your agency.
+        </p>
+        <Button className="text-lg px-6 py-3 rounded-2xl">Book Demo</Button>
+      </section>
+    </div>
+  );
+}
